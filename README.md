@@ -27,10 +27,39 @@ This project was created as part of **Assignment 2** for Acescore.
 
 ---
 
-## 📦 Installation & Setup
+---
 
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/Anurag-git04/Acescore_Crypto_Assingment.git
-cd Acescore_Crypto_Assingment
-```
+## 🧩 How It Works
+
+1. **State Management with Redux Toolkit**  
+   - The app uses a Redux slice (`cryptoSlice.ts`) to handle:
+     - Fetching crypto data from the API.
+     - Managing loading and error states.
+     - Filtering by search term.
+     - Sorting by name or price.
+
+2. **Auto-Refresh Feature**  
+   - The data refreshes automatically every **60 seconds** using `setInterval`.
+   - The refresh is managed inside a `useEffect` hook to keep data live without manual reload.
+
+3. **Search and Sort**  
+   - Search filters coins based on their name.
+   - Sort dropdown allows sorting by **name** (alphabetically) or **price** (ascending).
+
+4. **API**  
+   - Fetches data from:
+     ```
+     https://api.coinranking.com/v2/coins?limit=10
+     ```
+   - Does **not require an API key** for basic usage.
+
+---
+
+## 📖 Example Redux Flow
+1. `fetchCryptos` async thunk sends API request.
+2. Data is stored in Redux state.
+3. UI components subscribe to the Redux store using `useAppSelector`.
+4. Search and sort actions update state and trigger re-render.
+
+---
+
