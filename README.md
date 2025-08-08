@@ -1,69 +1,36 @@
-# React + TypeScript + Vite
+# 🪙 Acescore Crypto Price Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Crypto Price Tracker** web application built with **React, TypeScript, and Redux Toolkit** that displays the top 10 cryptocurrencies with live prices.  
+This project was created as part of **Assignment 2** for Acescore.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+🔗 [View on Vercel](https://acescore-crypto-assingment.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
+- Fetches **top 10 cryptocurrencies** using the [CoinRanking API](https://api.coinranking.com/v2/coins?limit=10) (no API key required).
+- Displays **name, symbol, and live price** in USD.
+- Auto-refreshes data **every 60 seconds**.
+- **Search** functionality to filter coins by name.
+- **Sort** by name or price.
+- Built with **Redux Toolkit** for state management and **TypeScript** for type safety.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tech Stack
+- **Frontend:** React + TypeScript
+- **State Management:** Redux Toolkit
+- **HTTP Client:** Axios
+- **Styling:** TailwindCSS
+- **Deployment:** Vercel
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📦 Installation & Setup
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Anurag-git04/Acescore_Crypto_Assingment.git
+cd Acescore_Crypto_Assingment
 ```
